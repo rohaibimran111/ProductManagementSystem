@@ -83,3 +83,6 @@ ProductManagementSystem/
 
 ### Main Menu
 ![Product Management System Main Menu](screenshots/main-menu.png)
+## Development Workflow
+
+This project uses Git and GitHub for version control.
