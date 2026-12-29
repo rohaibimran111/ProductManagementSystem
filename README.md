@@ -79,3 +79,7 @@ ProductManagementSystem/
 ├── .gitignore
 └── README.md
 ```
+## Application Preview
+
+### Main Menu
+![Product Management System Main Menu](screenshots/main-menu.png)
