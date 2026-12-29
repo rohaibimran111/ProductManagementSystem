@@ -1,0 +1,59 @@
+[
+    {
+        "product_id": 102,
+        "name": "Rice",
+        "price": 1200.0,
+        "quantity": 40,
+        "category": "fruits"
+    },
+    {
+        "product_id": 101,
+        "name": "sugar",
+        "price": 200.0,
+        "quantity": 230,
+        "category": "vegetable"
+    },
+    {
+        "product_id": 103,
+        "name": "MANGO",
+        "price": 12.0,
+        "quantity": 2000,
+        "category": "FRUITS"
+    },
+    {
+        "product_id": 104,
+        "name": "GUAVA",
+        "price": 34.0,
+        "quantity": 233,
+        "category": "FRUITS"
+    },
+    {
+        "product_id": 105,
+        "name": "GRAPS",
+        "price": 340.0,
+        "quantity": 34,
+        "category": "32"
+    },
+    {
+        "product_id": 106,
+        "name": "carrot",
+        "price": 23.0,
+        "quantity": 32,
+        "category": "12"
+    },
+    {
+        "product_id": 107,
+        "name": "milk",
+        "price": 45.0,
+        "quantity": 34,
+        "category": "23"
+    },
+    {
+        "product_id": 108,
+        "name": "butter",
+        "price": 12.0,
+        "quantity": -87,
+        "category": "87"
+    }
+]
+
