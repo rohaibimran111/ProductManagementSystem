@@ -33,6 +33,25 @@ The system includes input validation to improve data accuracy and prevent invali
 - Ensures required text fields are not empty.
 - Validates product information before processing it.
 
+## Installation & Setup
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/rohaibimran111/ProductManagementSystem.git
+```
+
+### 2. Navigate to the Project Folder
+
+```bash
+cd ProductManagementSystem
+```
+
+### 3. Run the Application
+
+```bash
+python main.py
+```
 ## Technologies Used
 
 - Python
