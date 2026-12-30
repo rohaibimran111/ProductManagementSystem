@@ -86,3 +86,7 @@ ProductManagementSystem/
 ## Development Workflow
 
 This project uses Git and GitHub for version control.
+
+## Search Feature Improvement
+
+Working on Issue #2: Improve Product Search Feature.
